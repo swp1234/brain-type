@@ -1,15 +1,15 @@
 /* === Neural Pathway Scanner - Dark Mode First === */
 :root {
-    --primary-color: #e040fb;
-    --primary-dark: #aa00cc;
-    --primary-light: #ff69f8;
-    --accent-color: #00d4ff;
-    --bg-dark: #0a0a1a;
-    --bg-card: rgba(255,255,255,0.05);
-    --bg-card-solid: #12122a;
-    --border-color: rgba(255,255,255,0.08);
-    --text-primary: #ffffff;
-    --text-secondary: #8a8aaa;
+    --primary-color: #8b5cf6;
+    --primary-dark: #6366f1;
+    --primary-light: #a78bfa;
+    --accent-color: #38bdf8;
+    --bg-dark: #090d16;
+    --bg-card: #111827;
+    --bg-card-solid: #111827;
+    --border-color: #273147;
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
     --success-color: #4ecdc4;
     --warning-color: #ffd93d;
     --error-color: #ff6b6b;
