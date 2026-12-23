@@ -1,5 +1,5 @@
 // 뇌 유형 테스트 - Service Worker
-const CACHE_NAME = 'brain-type-v7-persona-theme';
+const CACHE_NAME = 'brain-type-v8-persona-theme';
 const urlsToCache = [
     './',
     './index.html',
