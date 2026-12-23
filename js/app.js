@@ -257,13 +257,14 @@ class BrainTypeQuiz {
         if (!guide) return;
         const lang = this.getCurrentLang();
         const paths = {
-            ko: '/portal/blog/ko/brain-type-work-study-action-plan.html',
-            zh: '/portal/blog/zh/brain-type-work-study-action-plan.html',
-            en: '/portal/blog/en/brain-type-work-study-action-plan.html',
             ja: '/portal/blog/ja/brain-type-test.html',
-            hi: '/portal/blog/hi/brain-type-test.html'
+            es: '/portal/blog/es/test-tipo-cerebro.html',
+            de: '/portal/blog/de/gehirn-typ-test.html',
+            fr: '/portal/blog/fr/test-type-cerveau.html'
         };
-        guide.href = paths[lang] || paths.en;
+        if (!paths[lang]) { guide.hidden = true; return; }
+        guide.hidden = false;
+        guide.href = paths[lang];
         guide.setAttribute('data-target-slug', lang + '-brain-type-action-guide');
     }
 
@@ -573,7 +574,7 @@ class BrainTypeQuiz {
     initTheme() {
         const toggle = document.getElementById('theme-toggle');
         const html = document.documentElement;
-        const saved = localStorage.getItem('app-theme') || 'dark';
+        const saved = localStorage.getItem('app-theme') || 'light';
         html.setAttribute('data-theme', saved);
         this.updateThemeBtn(saved);
 

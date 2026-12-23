@@ -1410,3 +1410,11 @@ button:focus:not(:focus-visible) { outline: none; }
 [data-theme="light"] .about-review-meta {
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
+
+[data-domain="persona"] .brain-intro-sticky-start { background: var(--t-accent) !important; color: var(--t-on-accent) !important; border: 0; border-radius: 0; box-shadow: none; }
+[data-domain="persona"] :is(.neural-metrics, .key-traits, .choice-btn, .result-description, .brain-description, .related-apps, .share-btn) { background: var(--t-surface); border: 3px solid var(--t-ink); border-radius: 0; color: var(--t-ink); }
+[data-domain="persona"] .growth-card-title { color: var(--t-ink); }
+[data-domain="persona"] .trait-tag { background: var(--t-raised); border-color: var(--t-ink); color: var(--t-ink); }
+[data-domain="persona"] .metric-value { color: var(--t-ink); }
+[data-domain="persona"][data-theme="light"] .brain-outline { stroke: var(--t-ink) !important; }
+[data-domain="persona"] #timer-circle { stroke: var(--t-ink); }

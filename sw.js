@@ -1,5 +1,5 @@
 // 뇌 유형 테스트 - Service Worker
-const CACHE_NAME = 'brain-type-v6-viral1';
+const CACHE_NAME = 'brain-type-v7-persona-theme';
 const urlsToCache = [
     './',
     './index.html',
@@ -34,6 +34,7 @@ self.addEventListener('install', (event) => {
 
 // Fetch
 self.addEventListener('fetch', (event) => {
+    if (event.request.method !== 'GET' || !event.request.url.startsWith(self.location.origin)) return;
     event.respondWith(
         caches.match(event.request)
             .then((response) => {

@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html data-ad-serving="suspended-invalid-traffic-2026-09-11" lang="en">
+<html data-ad-serving="suspended-invalid-traffic-2026-09-11" lang="en" data-theme="light" data-dopabrain-theme="d" data-domain="persona">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -135,7 +135,7 @@
     <link rel="manifest" href="manifest.json">
     <link rel="icon" href="icon-192.svg">
     <link rel="apple-touch-icon" href="icon-192.svg">
-    <meta name="theme-color" content="#e040fb">
+    <meta name="theme-color" content="#FFD21F">
 
     <!-- CSS -->
     <link rel="stylesheet" href="css/style.css">
@@ -143,6 +143,8 @@
     <!-- Preload critical scripts -->
     <link rel="preload" href="js/i18n.js" as="script">
     <link rel="preload" href="js/app.js" as="script">
+  <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
+  <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261223c">
 </head>
 <body data-brain-type-contract="2026-08-30">
     <!-- Skip to main content link for keyboard users -->
@@ -184,34 +186,8 @@
 
         <!-- INTRO SCREEN -->
         <div id="intro-screen" class="screen active">
-            <div class="intro-content">
-                <div class="brain-visual-intro">
-                    <svg class="brain-svg-intro" viewBox="0 0 200 200" aria-hidden="true">
-                        <defs>
-                            <filter id="glow-intro">
-                                <feGaussianBlur stdDeviation="3" result="coloredBlur"/>
-                                <feMerge>
-                                    <feMergeNode in="coloredBlur"/>
-                                    <feMergeNode in="SourceGraphic"/>
-                                </feMerge>
-                            </filter>
-                        </defs>
-                        <!-- Brain outline -->
-                        <path class="brain-outline" d="M100,30 C60,30 35,55 35,85 C35,100 40,110 45,118 C38,125 32,135 32,148 C32,168 48,180 70,180 C80,180 88,176 94,170 L100,170 L106,170 C112,176 120,180 130,180 C152,180 168,168 168,148 C168,135 162,125 155,118 C160,110 165,100 165,85 C165,55 140,30 100,30Z" fill="none" stroke="rgba(224,64,251,0.3)" stroke-width="1.5"/>
-                        <!-- Neural pathways (animated in intro) -->
-                        <path class="neural-path intro-path p1" d="M70,60 Q85,50 100,65 Q115,80 95,95" fill="none" stroke="rgba(224,64,251,0.6)" stroke-width="1.5" filter="url(#glow-intro)"/>
-                        <path class="neural-path intro-path p2" d="M130,60 Q115,50 100,65 Q85,80 105,95" fill="none" stroke="rgba(0,212,255,0.6)" stroke-width="1.5" filter="url(#glow-intro)"/>
-                        <path class="neural-path intro-path p3" d="M60,100 Q75,90 90,100 Q105,110 85,125" fill="none" stroke="rgba(255,107,107,0.6)" stroke-width="1.5" filter="url(#glow-intro)"/>
-                        <path class="neural-path intro-path p4" d="M140,100 Q125,90 110,100 Q95,110 115,125" fill="none" stroke="rgba(78,205,196,0.6)" stroke-width="1.5" filter="url(#glow-intro)"/>
-                        <path class="neural-path intro-path p5" d="M80,130 Q90,120 100,130 Q110,140 100,155" fill="none" stroke="rgba(155,89,182,0.6)" stroke-width="1.5" filter="url(#glow-intro)"/>
-                        <!-- Neural dots -->
-                        <circle class="neural-dot nd1" cx="100" cy="65" r="3" fill="#e040fb"/>
-                        <circle class="neural-dot nd2" cx="85" cy="95" r="2.5" fill="#00d4ff"/>
-                        <circle class="neural-dot nd3" cx="115" cy="95" r="2.5" fill="#ff6b6b"/>
-                        <circle class="neural-dot nd4" cx="100" cy="130" r="3" fill="#4ecdc4"/>
-                        <circle class="neural-dot nd5" cx="100" cy="155" r="2" fill="#9b59b6"/>
-                    </svg>
-                </div>
+            <div class="intro-content dx-intro">
+                <div class="dx-stage" aria-hidden="true"><img class="dx-char" src="/portal/img/domains/persona/brain-type.svg" alt="" width="240" height="180"></div>
                 <h1 class="intro-title" data-i18n="intro.title">Brain Type Test</h1>
                 <p class="intro-subtitle" data-i18n="intro.subtitle">Explore your decision-making preferences through 10 timed choices.</p>
 
@@ -255,10 +231,6 @@
                         <a href="/portal/mbti/" class="growth-card" data-growth-surface="intro_mbti_hub" data-target-slug="portal-mbti">
                             <span class="growth-card-title" data-i18n="growth.mbti">MBTI type map</span>
                             <span class="growth-card-desc" data-i18n="growth.mbtiDesc">Compare your thinking style with the 16 personality profiles.</span>
-                        </a>
-                        <a href="/portal/blog/en/brain-type-work-study-action-plan.html" class="growth-card" id="brain-type-action-guide" data-growth-surface="intro_brain_type_guide" data-target-slug="brain-type-work-study-action-plan">
-                            <span class="growth-card-title" data-i18n="growth.guide">Brain type guide</span>
-                            <span class="growth-card-desc" data-i18n="growth.guideDesc">Read how brain type results connect to habits, work, and relationships.</span>
                         </a>
                     </div>
                 </nav>
@@ -517,7 +489,6 @@
         <a href="/stress-check/" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;box-sizing:border-box;">🔴 Stress Check</a>
         <a href="/future-self/" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;box-sizing:border-box;">🔮 Future Self</a>
         <a href="/hsp-test/" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;box-sizing:border-box;">🌸 HSP Test</a>
-        <a href="/stress-type/" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;box-sizing:border-box;">😰 Stress Type</a>
         <a href="/emotional-age/" style="display:inline-flex;align-items:center;min-height:44px;padding:8px 14px;background:rgba(255,255,255,0.08);border-radius:8px;text-decoration:none;color:inherit;font-size:13px;box-sizing:border-box;">💭 Emotional Age</a>
       </div>
     </section>
