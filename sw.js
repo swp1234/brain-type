@@ -1,5 +1,5 @@
 // 뇌 유형 테스트 - Service Worker
-const CACHE_NAME = 'brain-type-v5-viral1';
+const CACHE_NAME = 'brain-type-v6-viral1';
 const urlsToCache = [
     './',
     './index.html',
