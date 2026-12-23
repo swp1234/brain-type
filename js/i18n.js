@@ -76,12 +76,11 @@ try {
             const currentUrl = new URL(window.location.href);
             const targetLang = updateHistory || currentUrl.searchParams.has('lang') ? lang : 'x-default';
             const targetHref = this.getSeoHref(targetLang);
-            const canonical = document.querySelector('link[rel="canonical"]');
-            if (canonical) canonical.href = targetHref;
             const ogUrl = document.querySelector('meta[property="og:url"]');
             if (ogUrl) ogUrl.content = targetHref;
             if (updateHistory) {
                 const nextUrl = new URL(targetHref);
+                nextUrl.search = lang === 'en' ? '' : `?lang=${lang}`;
                 nextUrl.hash = currentUrl.hash;
                 window.history.replaceState({}, '', nextUrl.pathname + nextUrl.search + nextUrl.hash);
             }
