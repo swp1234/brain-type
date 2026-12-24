@@ -170,13 +170,13 @@
     "futureSelf": "Test du Moi Futur"
   },
   "growth": {
-    "heading": "Continue a explorer ta carte cognitive",
+    "heading": "Continue à explorer ta carte cognitive",
     "tests": "Tous les tests psychologiques",
-    "testsDesc": "Trouve EQ, HSP, stress, relations et tests de personnalite dans un seul hub.",
+    "testsDesc": "Trouve EQ, HSP, stress, relations et tests de personnalité dans un seul hub.",
     "mbti": "Carte des types MBTI",
-    "mbtiDesc": "Compare ton style de pensee aux 16 profils de personnalite.",
-    "guide": "Guide du type cerebral",
-    "guideDesc": "Lis comment ton resultat se relie aux habitudes, au travail et aux relations."
+    "mbtiDesc": "Compare ton style de pensée aux 16 profils de personnalité.",
+    "guide": "Guide du type cérébral",
+    "guideDesc": "Lis comment ton résultat se relie aux habitudes, au travail et aux relations."
   },
   "share": {
     "twitterText": "Mon type de cerveau est {type}{emoji} ! Découvert avec le test de type cérébral.",
@@ -195,17 +195,17 @@
     "back": "DopaBrain Accueil"
   },
   "engage": {
-    "result1": "Cerveau Createur -- Imagination & Innovation",
-    "result2": "Cerveau Analyste -- Logique & Donnees",
-    "result3": "Cerveau Empathe -- Intelligence Emotionnelle",
-    "result4": "Cerveau Stratege -- Planification & Leadership",
+    "result1": "Cerveau Créateur -- Imagination & Innovation",
+    "result2": "Cerveau Analyste -- Logique & Données",
+    "result3": "Cerveau Empathe -- Intelligence Émotionnelle",
+    "result4": "Cerveau Stratège -- Planification & Leadership",
     "trustNote": "Privé · sans inscription · résultat immédiat"
   },
   "about": {
     "toggle": "À propos de ce test de type de cerveau",
-    "heading1": "Comment ca fonctionne",
+    "heading1": "Comment ça fonctionne",
     "text1": "Dix choix comparent des préférences comme planifier ou agir, nouveauté ou familiarité, intuition ou recherche. Chaque réponse pondère les profils associés.",
-    "heading2": "Comprendre Votre Type Cerebral",
+    "heading2": "Comprendre Votre Type Cérébral",
     "text2": "Les huit profils sont des pistes de réflexion, pas des identités fixes. Comparez le résultat à des situations réelles et gardez seulement ce qui vous aide.",
     "heading3": "Ce que ce quiz ne mesure pas",
     "text3": "Ce quiz de divertissement ne scanne pas le cerveau, ne mesure pas la dopamine, ne pose aucun diagnostic et ne remplace pas un avis psychologique ou médical.",
