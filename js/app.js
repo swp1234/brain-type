@@ -202,18 +202,16 @@ class BrainTypeQuiz {
         this.autoStartConsumed = false;
         this.introStickyViewSent = false;
         this.introStickyMountTimer = null;
-        this.hideLoader();
         this.init();
     }
 
     hideLoader() {
-        window.addEventListener('load', () => {
-            const loader = document.getElementById('app-loader');
-            if (loader) {
-                loader.classList.add('hidden');
-                setTimeout(() => loader.remove(), 300);
-            }
-        });
+        // Not on window load: that waits for ad, font and analytics files, which may never answer in some countries.
+        const loader = document.getElementById('app-loader');
+        if (loader) {
+            loader.classList.add('hidden');
+            setTimeout(() => loader.remove(), 300);
+        }
     }
 
     async init() {
@@ -225,6 +223,7 @@ class BrainTypeQuiz {
             console.warn('i18n init failed:', e.message);
         }
         this.setupEventListeners();
+        this.hideLoader();
         this.updateGrowthGuideLink();
         this.syncFooterLinks();
         this.tryAutoStart();
