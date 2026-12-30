@@ -5,13 +5,13 @@
     "skipLink": "Zum Inhalt springen"
   },
   "meta": {
-    "description": "Erkunden Sie mit 10 Entscheidungen Ihre kreativen, analytischen, empathischen, intuitiven und strategischen Denkpräferenzen.",
+    "description": "Entdecke deinen Gehirntyp mit 10 schnellen Entscheidungen. Bist du eher kreativ, analytisch oder einfühlsam? Ein kostenloses Online-Quiz, kein Gehirnscan und keine Diagnose.",
     "keywords": "Gehirntyp-Test, kognitiver Stil, Entscheidungsstil, Denkstil-Quiz",
-    "og_title": "Gehirntyp-Test - Quiz zum kognitiven Stil",
-    "og_description": "Erkunden Sie Ihre Entscheidungspräferenzen mit 10 Fragen. Kostenlos, privat und ohne Anmeldung.",
-    "twitter_title": "Gehirntyp-Test - Quiz zum kognitiven Stil",
-    "twitter_description": "Erkunden Sie Ihre Entscheidungspräferenzen mit 10 Fragen.",
-    "page_title": "Gehirntyp-Test - Kostenloses Stil-Quiz | DopaBrain"
+    "og_title": "Gehirntyp-Test - Kostenloses Online-Quiz, 10 Entscheidungen",
+    "og_description": "Entdecke deinen Gehirntyp mit 10 schnellen Entscheidungen. Bist du eher kreativ, analytisch oder einfühlsam? Ein kostenloses Online-Quiz, kein Gehirnscan und keine Diagnose.",
+    "twitter_title": "Gehirntyp-Test - Kostenloses Online-Quiz, 10 Entscheidungen",
+    "twitter_description": "Entdecke deinen Gehirntyp mit 10 schnellen Entscheidungen. Bist du eher kreativ, analytisch oder einfühlsam? Ein kostenloses Online-Quiz, kein Gehirnscan und keine Diagnose.",
+    "page_title": "Gehirntyp-Test - Kostenloses Online-Quiz, 10 Entscheidungen | DopaBrain"
   },
   "intro": {
     "title": "Gehirntyp-Test",
@@ -145,20 +145,14 @@
       "trait4": "Schnelle Entscheidungen"
     }
   },
-  "metric": {
-    "creativity": "Kreativität",
-    "logic": "Logik",
-    "empathy": "Empathie",
-    "intuition": "Intuition",
-    "drive": "Antrieb"
-  },
   "result": {
-    "neural_metrics": "Profildimensionen",
+    "neural_metrics": "Typen, die deinen Antworten am nächsten sind",
     "key_traits": "Kernmerkmale",
     "share": "Ergebnis teilen",
     "related": "Verwandte Tests",
     "moreTests": "Mehr entdecken",
-    "profileStat": "Deine Antworten passen am ehesten zu 1 von 8 Reflexionsprofilen."
+    "profileStat": "Deine Antworten passen am ehesten zu 1 von 8 Reflexionsprofilen.",
+    "points": "{n} Punkte"
   },
   "related": {
     "eqTest": "EQ-Test",
@@ -209,15 +203,15 @@
     "text2": "Die acht Profile sind Denkanstöße und keine festen Identitäten. Vergleichen Sie das Ergebnis mit echten Situationen und nutzen Sie nur hilfreiche Beobachtungen.",
     "heading3": "Was dieses Quiz nicht misst",
     "text3": "Dieses Unterhaltungsquiz scannt kein Gehirn, misst kein Dopamin, stellt keine Diagnose und ersetzt keine psychologische oder medizinische Beratung.",
-    "heading4": "5 Dimensionen der kognitiven Verarbeitung",
-    "text4": "Jede intuitive Wahl spiegelt Ihre Gewichtung in fünf Hauptdenkweisen wider: Kreativität (divergentes Denken), Logik (systematisches Denken), Empathie (soziale Wahrnehmung), Intuition (Mustererkennung) und Tatkraft (entschlossenes Handeln).",
+    "heading4": "So werden die Punkte gezählt",
+    "text4": "Jede Antwort gibt den passenden Typen Punkte. Nach zehn Entscheidungen ist der Typ mit den meisten Punkten dein Ergebnis, die nächsten beiden werden mit angezeigt.",
     "heading5": "Häufig gestellte Fragen (FAQ)",
     "faq1Q": "Q: Können sich Denkstile im Laufe der Zeit verändern?",
     "faq1A": "A: Ja. Denk- und Entscheidungsgewohnheiten passen sich dynamisch an veränderte Lebensumstände, Berufe, Stressniveaus und mentale Übung an.",
     "faq2Q": "Q: Ist ein Gehirntyp den anderen überlegen?",
     "faq2A": "A: Keineswegs. Erfolgreiche Problemlösung erfordert vielfältige Profile – von analytischen Prüfern und visionären Pionieren bis hin zu empathischen Vermittlern und disziplinierten Machern.",
     "faq3Q": "Q: Warum nutzt der Test ein 3-Sekunden-Zeitlimit?",
-    "faq3A": "A: Schnelle Entscheidungen umgehen bewusstes Grübeln und soziale Erwünschtheit und greifen auf Daniel Kahnemans intuitives 'System 1'-Denken zurück.",
+    "faq3A": "A: Damit du nach dem ersten Gefühl wählst, statt jede Option abzuwägen. Läuft die Zeit ab, wird nichts für dich ausgewählt, du kannst dir also Zeit lassen.",
     "faq4Q": "Q: Bleiben meine Daten und Antworten privat?",
     "faq4A": "A: Vollständig privat. Sämtliche Auswertungen erfolgen lokal in Ihrem Webbrowser; keine Daten werden gespeichert oder übertragen.",
     "heading6": "Wissenschaftliche Referenzen",

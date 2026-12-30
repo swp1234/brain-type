@@ -5,13 +5,13 @@
     "skipLink": "Langsung ke konten"
   },
   "meta": {
-    "description": "Jelajahi preferensi keputusan kreatif, analitis, empatik, intuitif, strategis, dan berorientasi tindakan melalui 10 pilihan.",
+    "description": "Temukan tipe otakmu lewat 10 keputusan cepat. Kamu lebih dekat ke kreator, penganalisis, atau empatik? Kuis online gratis, bukan pemindaian otak atau diagnosis.",
     "keywords": "tes tipe otak, gaya kognitif, gaya keputusan, kuis cara berpikir",
-    "og_title": "Tes Tipe Otak - Kuis Gaya Kognitif",
-    "og_description": "Jelajahi preferensi keputusan dalam 10 pertanyaan. Gratis, privat, tanpa pendaftaran.",
-    "twitter_title": "Tes Tipe Otak - Kuis Gaya Kognitif",
-    "twitter_description": "Jelajahi preferensi keputusan dalam 10 pertanyaan.",
-    "page_title": "Tes Tipe Otak Gratis | DopaBrain"
+    "og_title": "Tes Tipe Otak - Kuis Online Gratis, 10 Pilihan",
+    "og_description": "Temukan tipe otakmu lewat 10 keputusan cepat. Kamu lebih dekat ke kreator, penganalisis, atau empatik? Kuis online gratis, bukan pemindaian otak atau diagnosis.",
+    "twitter_title": "Tes Tipe Otak - Kuis Online Gratis, 10 Pilihan",
+    "twitter_description": "Temukan tipe otakmu lewat 10 keputusan cepat. Kamu lebih dekat ke kreator, penganalisis, atau empatik? Kuis online gratis, bukan pemindaian otak atau diagnosis.",
+    "page_title": "Tes Tipe Otak - Kuis Online Gratis, 10 Pilihan | DopaBrain"
   },
   "intro": {
     "title": "Tes Tipe Otak",
@@ -145,20 +145,14 @@
       "trait4": "Keputusan cepat"
     }
   },
-  "metric": {
-    "creativity": "Kreativitas",
-    "logic": "Logika",
-    "empathy": "Empati",
-    "intuition": "Intuisi",
-    "drive": "Dorongan"
-  },
   "result": {
-    "neural_metrics": "Dimensi Profil",
+    "neural_metrics": "Tipe yang paling dekat dengan jawabanmu",
     "key_traits": "Sifat Utama",
     "share": "Bagikan Hasil",
     "related": "Tes Terkait",
     "moreTests": "Jelajahi lagi",
-    "profileStat": "Jawabanmu paling dekat dengan 1 dari 8 profil refleksi."
+    "profileStat": "Jawabanmu paling dekat dengan 1 dari 8 profil refleksi.",
+    "points": "{n} poin"
   },
   "related": {
     "eqTest": "Tes EQ",
@@ -209,15 +203,15 @@
     "text2": "Delapan profil adalah bahan refleksi, bukan identitas tetap. Bandingkan hasil dengan situasi nyata dan gunakan hanya pengamatan yang membantu.",
     "heading3": "Yang Tidak Diukur Kuis Ini",
     "text3": "Kuis hiburan ini tidak memindai otak, mengukur dopamin, mendiagnosis kondisi, atau menggantikan nasihat psikologis maupun medis.",
-    "heading4": "5 Dimensi Pemrosesan Kognitif",
-    "text4": "Pilihan intuitif memetakan lima gaya berpikir: Kreativitas (gagasan divergen), Logika (penalaran sistematis), Empati (kepekaan emosional), Intuisi (pengenalan pola bawah sadar), dan Penggerak (eksekusi tegas).",
+    "heading4": "Cara poin dihitung",
+    "text4": "Setiap jawaban menambah poin pada tipe yang cocok. Setelah sepuluh pilihan, tipe dengan poin terbanyak menjadi hasilmu, dan dua tipe berikutnya ikut ditampilkan.",
     "heading5": "Pertanyaan Umum (FAQ)",
     "faq1Q": "Q: Bisakah gaya kognitif berubah seiring waktu?",
     "faq1A": "A: Ya. Kebiasaan berpikir dan pola keputusan dapat beradaptasi fleksibel dengan lingkungan kerja, tingkat stres, dan latihan mental terarah.",
     "faq2Q": "Q: Apakah ada jenis otak yang lebih unggul?",
     "faq2A": "A: Sama sekali tidak. Pemecahan masalah yang efektif memerlukan kolaborasi berbagai gaya berpikir: analis kritis, inovator visioner, komunikator empatik, dan eksekutor disiplin.",
     "faq3Q": "Q: Mengapa tes menggunakan batas waktu 3 detik?",
-    "faq3A": "A: Batas waktu cepat mencegah overthinking dan memicu pemrosesan heuristik 'Sistem 1' Daniel Kahneman yang berakar pada intuisi murni.",
+    "faq3A": "A: Supaya kamu memilih berdasarkan reaksi pertama, bukan menimbang setiap pilihan. Saat waktu habis, tidak ada yang dipilihkan untukmu, jadi kamu tetap bisa santai.",
     "faq4Q": "Q: Apakah data jawaban saya terlindungi?",
     "faq4A": "A: Sepenuhnya privat. Semua perhitungan berlangsung di peramban lokal tanpa pengiriman data ke server eksternal.",
     "heading6": "Referensi Ilmiah & Landasan Teori",

@@ -5,13 +5,13 @@
     "skipLink": "Skip to main"
   },
   "meta": {
-    "description": "Take 10 timed choices to explore your cognitive style. Compare creative, analytical, empathic, intuitive, strategic, and action-oriented preferences.",
+    "description": "Discover your brain type with 10 rapid-fire decisions. Are you a Creator, Analyzer, or Empath? A free online quiz, not a brain scan or a diagnosis.",
     "keywords": "brain type test, cognitive style quiz, decision style test, thinking style",
-    "og_title": "Brain Type Test - Cognitive Style Quiz",
-    "og_description": "Explore your decision-making preferences with 10 timed choices. Free, private, instant result.",
-    "twitter_title": "Brain Type Test - Cognitive Style Quiz",
-    "twitter_description": "Explore your decision-making preferences with 10 timed choices.",
-    "page_title": "Brain Type Test - Free Cognitive Style Quiz | DopaBrain"
+    "og_title": "Brain Type Test - Free Online Quiz, 10 Quick Choices",
+    "og_description": "Discover your brain type with 10 rapid-fire decisions. Are you a Creator, Analyzer, or Empath? A free online quiz, not a brain scan or a diagnosis.",
+    "twitter_title": "Brain Type Test - Free Online Quiz, 10 Quick Choices",
+    "twitter_description": "Discover your brain type with 10 rapid-fire decisions. Are you a Creator, Analyzer, or Empath? A free online quiz, not a brain scan or a diagnosis.",
+    "page_title": "Brain Type Test - Free Online Quiz, 10 Quick Choices | DopaBrain"
   },
   "intro": {
     "title": "Brain Type Test",
@@ -145,20 +145,14 @@
       "trait4": "Quick decisions"
     }
   },
-  "metric": {
-    "creativity": "Creativity",
-    "logic": "Logic",
-    "empathy": "Empathy",
-    "intuition": "Intuition",
-    "drive": "Drive"
-  },
   "result": {
-    "neural_metrics": "Profile Dimensions",
+    "neural_metrics": "Types closest to your answers",
     "key_traits": "Key Traits",
     "share": "Share Your Result",
     "related": "Related Tests",
     "moreTests": "Explore More",
-    "profileStat": "Your answers map most closely to 1 of 8 reflection profiles."
+    "profileStat": "Your answers map most closely to 1 of 8 reflection profiles.",
+    "points": "{n} points"
   },
   "related": {
     "eqTest": "EQ Test",
@@ -209,15 +203,15 @@
     "text2": "The eight profiles are reflection prompts, not fixed identities. Compare the result with real situations and keep only the observations that help you make a better choice.",
     "heading3": "What This Quiz Does Not Measure",
     "text3": "This entertainment quiz does not scan your brain, measure dopamine, diagnose a condition, or replace psychological or medical advice.",
-    "heading4": "5 Cognitive Processing Dimensions",
-    "text4": "Each rapid choice reflects your intuitive weighting across five primary thinking modes: Creativity (divergent idea generation), Logic (structured systematic reasoning), Empathy (emotional attunement and social awareness), Intuition (rapid subconscious pattern matching), and Drive (decisive action under momentum). Your balance across these five dimensions forms your unique cognitive profile.",
+    "heading4": "How the score is counted",
+    "text4": "Each answer adds points to the types it fits. After ten choices, the type with the most points is your result, and the next two are shown with it.",
     "heading5": "Frequently Asked Questions",
     "faq1Q": "Q: Can cognitive styles change over time?",
     "faq1A": "A: Yes. Unlike fixed neurological traits, cognitive styles and decision habits adapt depending on your current environment, profession, stress levels, and deliberate mental practice.",
     "faq2Q": "Q: Is one brain type superior to another?",
     "faq2A": "A: Not at all. High-performance teams and healthy problem-solving require diverse cognitive profiles—from analytical fact-checkers and visionary pioneers to empathetic communicators and disciplined executors.",
     "faq3Q": "Q: Why does the test use 3-second rapid choices?",
-    "faq3A": "A: Rapid time limits bypass conscious overthinking and social desirability bias, tapping into what cognitive psychologist Daniel Kahneman termed 'System 1' intuitive heuristic processing.",
+    "faq3A": "A: It nudges you to go with your first reaction instead of weighing every option. When the time runs out, nothing is chosen for you, so you can still take your time.",
     "faq4Q": "Q: Are my test choices private?",
     "faq4A": "A: Completely private. All calculations happen entirely within your local browser session. No answer selections or personality scores are tracked or stored.",
     "heading6": "References & Theoretical Background",

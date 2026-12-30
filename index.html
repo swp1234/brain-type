@@ -8,14 +8,15 @@
     <!-- Resource hints for external domains -->
     <link rel="preconnect" href="https://www.googletagmanager.com">
     <link rel="dns-prefetch" href="https://www.googletagmanager.com">
-    <meta name="description" content="Take 10 timed choices to explore your cognitive style. Compare creative, analytical, empathic, intuitive, strategic, and action-oriented preferences." data-i18n="meta.description">
+    <meta name="description" content="Discover your brain type with 10 rapid-fire decisions. Are you a Creator, Analyzer, or Empath? A free online quiz, not a brain scan or a diagnosis." data-i18n="meta.description">
     <meta name="keywords" content="brain type test, cognitive style quiz, decision style test, thinking style" data-i18n="meta.keywords">
     <meta property="og:type" content="website">
-    <meta property="og:title" content="Brain Type Test - Cognitive Style Quiz" data-i18n="meta.og_title">
-    <meta property="og:description" content="Explore your decision-making preferences with 10 timed choices. Free, private, instant result." data-i18n="meta.og_description">
-    <meta property="og:image" content="https://dopabrain.com/portal/img/og/brain-type.png">
+    <meta property="og:title" content="Brain Type Test - Free Online Quiz, 10 Quick Choices | DopaBrain" data-i18n="meta.og_title">
+    <meta property="og:description" content="Discover your brain type with 10 rapid-fire decisions. Are you a Creator, Analyzer, or Empath? A free online quiz, not a brain scan or a diagnosis." data-i18n="meta.og_description">
+    <meta property="og:image" content="https://dopabrain.com/portal/img/share/brain-type.png">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
+    <meta property="og:image:type" content="image/png">
     <meta property="og:url" content="https://dopabrain.com/brain-type/">
     <meta property="og:locale" content="en_US">
     <meta property="og:locale:alternate" content="ko_KR">
@@ -28,14 +29,16 @@
 <link rel="alternate" hreflang="x-default" href="https://dopabrain.com/brain-type/">
     <link rel="alternate" type="application/rss+xml" title="DopaBrain Guides RSS" href="https://dopabrain.com/portal/blog/feed.xml">
     <meta name="twitter:card" content="summary_large_image">
-    <meta name="twitter:title" content="Brain Type Test - Cognitive Style Quiz" data-i18n="meta.twitter_title">
-    <meta name="twitter:description" content="Explore your decision-making preferences with 10 timed choices." data-i18n="meta.twitter_description">
-    <meta name="twitter:image" content="https://dopabrain.com/portal/img/og/brain-type.png">
+    <meta name="twitter:title" content="Brain Type Test - Free Online Quiz, 10 Quick Choices | DopaBrain" data-i18n="meta.twitter_title">
+    <meta name="twitter:description" content="Discover your brain type with 10 rapid-fire decisions. Are you a Creator, Analyzer, or Empath? A free online quiz, not a brain scan or a diagnosis." data-i18n="meta.twitter_description">
+    <meta name="twitter:image" content="https://dopabrain.com/portal/img/share/brain-type.png">
     <meta name="twitter:site" content="@dopabrain">
     <link rel="canonical" href="https://dopabrain.com/brain-type/">
-    <meta name="dateModified" content="2026-11-07">
-    <title data-i18n="meta.page_title">Brain Type Test - Free Cognitive Style Quiz | DopaBrain</title>
-    <script>
+    <meta name="dateModified" content="2026-12-30">
+    <title data-i18n="meta.page_title">Brain Type Test - Free Online Quiz, 10 Quick Choices | DopaBrain</title>
+    <script>/* A browser that blocks site storage gets a temporary one, so the page still works. */
+(function(){['localStorage','sessionStorage'].forEach(function(n){try{if(window[n])return}catch(e){}var d=Object.create(null);Object.defineProperty(window,n,{configurable:true,value:{getItem:function(k){return k in d?d[k]:null},setItem:function(k,v){d[k]=String(v)},removeItem:function(k){delete d[k]},clear:function(){d=Object.create(null)},key:function(i){return Object.keys(d)[i]||null},get length(){return Object.keys(d).length}}})})})()</script>
+<script>
     (function () {
         var lang = new URLSearchParams(window.location.search).get('lang');
         if (!lang) return;
@@ -54,8 +57,8 @@
           "name": "Brain Type Test - Cognitive Style Quiz",
           "description": "Ten timed choices group decision-making preferences into one of eight reflection profiles. This entertainment quiz is not a neurological or clinical assessment.",
           "url": "https://dopabrain.com/brain-type/",
-          "image": "https://dopabrain.com/brain-type/icon-512.svg",
-          "dateModified": "2026-11-07",
+          "image": "https://dopabrain.com/portal/img/share/brain-type.png",
+          "dateModified": "2026-12-30",
           "applicationCategory": "EntertainmentApplication",
           "operatingSystem": "All",
           "browserRequirements": "Requires JavaScript. Modern browser (Chrome, Safari, Firefox, Edge).",
@@ -127,11 +130,11 @@
     <meta name="theme-color" content="#FFD21F">
 
     <!-- CSS -->
-    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/style.css?v=20261230">
 
     <!-- Preload critical scripts -->
-    <link rel="preload" href="js/i18n.js" as="script">
-    <link rel="preload" href="js/app.js" as="script">
+    <link rel="preload" href="js/i18n.js?v=20261230" as="script">
+    <link rel="preload" href="js/app.js?v=20261230" as="script">
   <link rel="stylesheet" id="dopabrain-theme-d-css" href="/portal/css/theme-d.css?v=20261223c">
   <link rel="stylesheet" id="dopabrain-domains-css" href="/portal/css/domains.css?v=20261224">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Gowun+Batang:wght@700&family=Jua&family=Nanum+Myeongjo:wght@800&family=Gowun+Dodum&display=swap" media="print" onload="this.media='all'">
@@ -181,6 +184,9 @@
                 <h1 class="intro-title" data-i18n="intro.title">Brain Type Test</h1>
                 <p class="intro-subtitle" data-i18n="intro.subtitle">Explore your decision-making preferences through 10 timed choices.</p>
 
+                <button id="start-btn" class="btn btn-primary btn-glow" data-i18n="button.start">Start the Free Quiz</button>
+                <p class="time-estimate" data-i18n="intro.time_estimate">Takes about 1 minute</p>
+
                 <!-- Result Preview Carousel -->
                 <div class="result-carousel" aria-live="polite">
                     <div class="carousel-track">
@@ -208,8 +214,6 @@
                     </div>
                 </div>
 
-                <button id="start-btn" class="btn btn-primary btn-glow" data-i18n="button.start">Start the Free Quiz</button>
-                <p class="time-estimate" data-i18n="intro.time_estimate">Takes about 1 minute</p>
 
                 <nav class="growth-bridge" aria-label="Brain type next paths">
                     <p class="growth-heading" data-i18n="growth.heading">Keep exploring your cognitive map</p>
@@ -224,6 +228,7 @@
                         </a>
                     </div>
                 </nav>
+                <button id="start-btn-end" type="button" class="btn btn-primary" data-i18n="button.start">Start the Free Quiz</button>
             </div>
         </div>
 
@@ -351,7 +356,7 @@
 
                 <!-- Profile dimensions -->
                 <div class="neural-metrics" id="neural-metrics">
-                    <h3 data-i18n="result.neural_metrics">Profile Dimensions</h3>
+                    <h3 data-i18n="result.neural_metrics">Types closest to your answers</h3>
                     <div class="metrics-grid" id="metrics-grid"></div>
                 </div>
 
@@ -424,8 +429,8 @@
           <p data-i18n="about.text2">The eight profiles are reflection prompts, not fixed identities. Compare the result with real situations and keep only the observations that help you make a better choice.</p>
           <h2 data-i18n="about.heading3">What This Quiz Does Not Measure</h2>
           <p data-i18n="about.text3">This entertainment quiz does not scan your brain, measure dopamine, diagnose a condition, or replace psychological or medical advice.</p>
-          <h2 data-i18n="about.heading4">5 Cognitive Processing Dimensions</h2>
-          <p data-i18n="about.text4">Each rapid choice reflects your intuitive weighting across five primary thinking modes: Creativity (divergent idea generation), Logic (structured systematic reasoning), Empathy (emotional attunement and social awareness), Intuition (rapid subconscious pattern matching), and Drive (decisive action under momentum). Your balance across these five dimensions forms your unique cognitive profile.</p>
+          <h2 data-i18n="about.heading4">How the score is counted</h2>
+          <p data-i18n="about.text4">Each answer adds points to the types it fits. After ten choices, the type with the most points is your result, and the next two are shown with it.</p>
 
           <h2 data-i18n="about.heading5">Frequently Asked Questions</h2>
           <div class="about-faq-item">
@@ -438,7 +443,7 @@
           </div>
           <div class="about-faq-item">
             <strong class="about-faq-q" data-i18n="about.faq3Q">Q: Why does the test use 3-second rapid choices?</strong>
-            <p class="about-faq-a" data-i18n="about.faq3A">A: Rapid time limits bypass conscious overthinking and social desirability bias, tapping into what cognitive psychologist Daniel Kahneman termed 'System 1' intuitive heuristic processing.</p>
+            <p class="about-faq-a" data-i18n="about.faq3A">A: It nudges you to go with your first reaction instead of weighing every option. When the time runs out, nothing is chosen for you, so you can still take your time.</p>
           </div>
           <div class="about-faq-item">
             <strong class="about-faq-q" data-i18n="about.faq4Q">Q: Are my test choices private?</strong>
@@ -468,8 +473,9 @@
         </a>
     </footer>
 
-    <script src="js/i18n.js" defer></script>
-    <script src="js/app.js" defer></script>
+    <script src="js/i18n.js?v=20261230" defer></script>
+    <script src="/portal/js/save-share.js?v=3" defer></script>
+    <script src="js/app.js?v=20261230" defer></script>
 
 
     <script src="/portal/js/cross-promo.js" defer></script>

@@ -5,13 +5,13 @@
     "skipLink": "Ir al contenido"
   },
   "meta": {
-    "description": "Explora con 10 decisiones tus preferencias creativas, analíticas, empáticas, intuitivas, estratégicas y orientadas a la acción.",
+    "description": "Descubre tu tipo de cerebro con 10 decisiones rápidas. ¿Eres más creador, analista o empático? Es un quiz gratis en línea, no un escáner cerebral ni un diagnóstico.",
     "keywords": "test tipo de cerebro, estilo cognitivo, estilo de decisión, test de pensamiento",
-    "og_title": "Test de tipo cerebral - Estilo cognitivo",
-    "og_description": "Explora tus preferencias de decisión con 10 preguntas. Gratis, privado y sin registro.",
-    "twitter_title": "Test de tipo cerebral - Estilo cognitivo",
-    "twitter_description": "Explora tus preferencias de decisión con 10 preguntas.",
-    "page_title": "Test de tipo cerebral gratis | DopaBrain"
+    "og_title": "Test de tipo cerebral - Quiz gratis, 10 elecciones",
+    "og_description": "Descubre tu tipo de cerebro con 10 decisiones rápidas. ¿Eres más creador, analista o empático? Es un quiz gratis en línea, no un escáner cerebral ni un diagnóstico.",
+    "twitter_title": "Test de tipo cerebral - Quiz gratis, 10 elecciones",
+    "twitter_description": "Descubre tu tipo de cerebro con 10 decisiones rápidas. ¿Eres más creador, analista o empático? Es un quiz gratis en línea, no un escáner cerebral ni un diagnóstico.",
+    "page_title": "Test de tipo cerebral - Quiz gratis, 10 elecciones | DopaBrain"
   },
   "intro": {
     "title": "Test de tipo cerebral",
@@ -145,20 +145,14 @@
       "trait4": "Decisiones rápidas"
     }
   },
-  "metric": {
-    "creativity": "Creatividad",
-    "logic": "Lógica",
-    "empathy": "Empatía",
-    "intuition": "Intuición",
-    "drive": "Impulso"
-  },
   "result": {
-    "neural_metrics": "Dimensiones del perfil",
+    "neural_metrics": "Tipos más cercanos a tus respuestas",
     "key_traits": "Rasgos clave",
     "share": "Compartir resultado",
     "related": "Tests relacionados",
     "moreTests": "Explorar más",
-    "profileStat": "Tus respuestas se aproximan a 1 de 8 perfiles de reflexión."
+    "profileStat": "Tus respuestas se aproximan a 1 de 8 perfiles de reflexión.",
+    "points": "{n} puntos"
   },
   "related": {
     "eqTest": "Test de EQ",
@@ -209,15 +203,15 @@
     "text2": "Los ocho perfiles son ideas para reflexionar, no identidades fijas. Compara el resultado con situaciones reales y conserva solo lo que te resulte útil.",
     "heading3": "Lo que este quiz no mide",
     "text3": "Este quiz de entretenimiento no escanea el cerebro, no mide dopamina, no diagnostica enfermedades ni sustituye consejo psicológico o médico.",
-    "heading4": "5 Dimensiones del Procesamiento Cognitivo",
-    "text4": "Cada elección rápida refleja tu ponderación intuitiva en cinco modos: Creatividad (ideas divergentes), Lógica (razonamiento estructurado), Empatía (sensibilidad emocional y social), Intuición (detección subconsciente de patrones) e Impulso (ejecución decidida).",
+    "heading4": "Cómo se cuentan los puntos",
+    "text4": "Cada respuesta suma puntos a los tipos con los que encaja. Tras diez elecciones, el tipo con más puntos es tu resultado, y también se muestran los dos siguientes.",
     "heading5": "Preguntas Frecuentes (FAQ)",
     "faq1Q": "Q: ¿Pueden cambiar los estilos cognitivos con el tiempo?",
     "faq1A": "A: Sí. A diferencia de rasgos biológicos fijos, los hábitos de pensamiento y estilos de decisión se adaptan según tu entorno, profesión, estrés y práctica mental deliberada.",
     "faq2Q": "Q: ¿Existe un tipo de cerebro superior a los demás?",
     "faq2A": "A: En absoluto. La resolución efectiva de problemas requiere perfiles diversos: desde analistas rigurosos y pioneros creativos hasta comunicadores empáticos y ejecutores disciplinados.",
     "faq3Q": "Q: ¿Por qué la prueba utiliza elecciones rápidas de 3 segundos?",
-    "faq3A": "A: El límite de tiempo evita el exceso de sobreanálisis y los sesgos de deseabilidad social, activando el procesamiento intuitivo del 'Sistema 1' definido por Daniel Kahneman.",
+    "faq3A": "A: Para que elijas por tu primera reacción en lugar de sopesar cada opción. Cuando se acaba el tiempo no se elige nada por ti, así que puedes ir con calma.",
     "faq4Q": "Q: ¿Son privadas mis elecciones y resultados?",
     "faq4A": "A: Totalmente privadas. Todos los cálculos se realizan localmente en tu navegador sin transferir respuestas ni puntuaciones a servidores externos.",
     "heading6": "Referencias y Marco Teórico",

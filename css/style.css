@@ -74,33 +74,7 @@ body {
     transition: background-color 0.3s, color 0.3s;
 }
 
-.brain-intro-sticky-start {
-    position: fixed;
-    left: 16px;
-    right: 16px;
-    bottom: max(14px, env(safe-area-inset-bottom));
-    z-index: 9000;
-    width: auto;
-    max-width: 420px;
-    min-height: 54px;
-    margin: 0 auto;
-    padding: 14px 18px;
-    border: 1px solid rgba(224,64,251,0.34);
-    border-radius: 8px;
-    background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
-    color: #fff;
-    box-shadow: 0 14px 36px rgba(0,0,0,0.34), 0 0 22px rgba(224,64,251,0.24);
-    font-size: 16px;
-    font-weight: 800;
-    line-height: 1.15;
-    cursor: pointer;
-}
 
-.brain-intro-sticky-start:active { transform: scale(0.98); }
-.brain-intro-sticky-start:focus-visible { outline: 3px solid var(--accent-color); outline-offset: 3px; }
-.brain-intro-sticky-label { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.has-brain-intro-sticky-start #intro-screen.active { padding-bottom: 92px; }
-[data-theme="light"] .brain-intro-sticky-start { box-shadow: 0 12px 28px rgba(170,0,204,0.2); }
 
 /* === App Loader === */
 .app-loader {
@@ -660,10 +634,6 @@ body {
     box-shadow: 0 0 24px rgba(224,64,251,0.3);
 }
 
-.choice-btn.timeout-auto {
-    border-color: var(--warning-color);
-    background: rgba(255,217,61,0.1);
-}
 
 /* === ANALYZING SCREEN === */
 #analyzing-screen {
@@ -1411,7 +1381,6 @@ button:focus:not(:focus-visible) { outline: none; }
     border-top: 1px solid rgba(0, 0, 0, 0.08);
 }
 
-[data-domain="persona"] .brain-intro-sticky-start { background: var(--t-accent) !important; color: var(--t-on-accent) !important; border: 0; border-radius: 0; box-shadow: none; }
 [data-domain="persona"] :is(.neural-metrics, .key-traits, .choice-btn, .result-description, .brain-description, .related-apps, .share-btn) { background: var(--t-surface); border: 3px solid var(--t-ink); border-radius: 0; color: var(--t-ink); }
 [data-domain="persona"] .growth-card-title { color: var(--t-ink); }
 [data-domain="persona"] .trait-tag { background: var(--t-raised); border-color: var(--t-ink); color: var(--t-ink); }

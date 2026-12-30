@@ -34,7 +34,7 @@ try {
                     this.isLoading = false;
                     return this.translations[lang];
                 }
-                const res = await fetch('js/locales/' + lang + '.json');
+                const res = await fetch('js/locales/' + lang + '.json?v=20261230');
                 if (!res.ok) throw new Error('Failed to load: ' + lang);
                 const data = await res.json();
                 this.translations[lang] = data;

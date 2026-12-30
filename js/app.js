@@ -1,3 +1,13 @@
+// The second tap of a double tap must not answer the next question or press what appears under the finger.
+(function (options) {
+  var last = null;
+  document.addEventListener('click', function (e) {
+    if (!e.isTrusted || !e.detail) return; // keyboard and scripts
+    var quick = last && e.timeStamp - last.time < 400 && Math.abs(e.clientX - last.x) < 30 && Math.abs(e.clientY - last.y) < 30;
+    if (quick && (e.target !== last.target || e.target.closest(options))) { e.preventDefault(); e.stopImmediatePropagation(); return; }
+    last = { time: e.timeStamp, x: e.clientX, y: e.clientY, target: e.target };
+  }, true);
+})('.choice-btn');
 // Brain Type Test - weighted preference quiz
 // Dimensions: selfReliance, novelty, intuition, empathy, action, challenge, innovation, extraversion, pressure, risk
 
@@ -35,8 +45,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.creator.tagline',
         descKey: 'type.creator.description',
         traitsKeys: ['type.creator.trait1', 'type.creator.trait2', 'type.creator.trait3', 'type.creator.trait4'],
-        // High: innovation, novelty, intuition
-        metrics: { creativity: 92, logic: 45, empathy: 68, intuition: 85, drive: 72 },
         color: '#ff6b6b'
     },
     analyzer: {
@@ -46,8 +54,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.analyzer.tagline',
         descKey: 'type.analyzer.description',
         traitsKeys: ['type.analyzer.trait1', 'type.analyzer.trait2', 'type.analyzer.trait3', 'type.analyzer.trait4'],
-        // High: logic/analysis (low intuition), planning (low action)
-        metrics: { creativity: 40, logic: 95, empathy: 50, intuition: 35, drive: 70 },
         color: '#4ecdc4'
     },
     empath: {
@@ -57,8 +63,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.empath.tagline',
         descKey: 'type.empath.description',
         traitsKeys: ['type.empath.trait1', 'type.empath.trait2', 'type.empath.trait3', 'type.empath.trait4'],
-        // High: empathy, harmony (low challenge), collaboration (low selfReliance)
-        metrics: { creativity: 60, logic: 48, empathy: 95, intuition: 78, drive: 55 },
         color: '#ff8fab'
     },
     intuitive: {
@@ -68,8 +72,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.intuitive.tagline',
         descKey: 'type.intuitive.description',
         traitsKeys: ['type.intuitive.trait1', 'type.intuitive.trait2', 'type.intuitive.trait3', 'type.intuitive.trait4'],
-        // High: intuition, risk, gut-feel
-        metrics: { creativity: 75, logic: 38, empathy: 65, intuition: 96, drive: 68 },
         color: '#9b59b6'
     },
     strategist: {
@@ -79,8 +81,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.strategist.tagline',
         descKey: 'type.strategist.description',
         traitsKeys: ['type.strategist.trait1', 'type.strategist.trait2', 'type.strategist.trait3', 'type.strategist.trait4'],
-        // High: planning (low action), analysis (low intuition), problem-solving (low empathy)
-        metrics: { creativity: 55, logic: 88, empathy: 42, intuition: 52, drive: 85 },
         color: '#f39c12'
     },
     visionary: {
@@ -90,8 +90,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.visionary.tagline',
         descKey: 'type.visionary.description',
         traitsKeys: ['type.visionary.trait1', 'type.visionary.trait2', 'type.visionary.trait3', 'type.visionary.trait4'],
-        // High: innovation, risk, novelty
-        metrics: { creativity: 90, logic: 52, empathy: 55, intuition: 80, drive: 88 },
         color: '#3498db'
     },
     guardian: {
@@ -101,8 +99,6 @@ const BRAIN_TYPES = {
         taglineKey: 'type.guardian.tagline',
         descKey: 'type.guardian.description',
         traitsKeys: ['type.guardian.trait1', 'type.guardian.trait2', 'type.guardian.trait3', 'type.guardian.trait4'],
-        // High: empathy, security (low risk), comfort (low novelty)
-        metrics: { creativity: 45, logic: 62, empathy: 90, intuition: 60, drive: 58 },
         color: '#1abc9c'
     },
     dynamo: {
@@ -112,15 +108,13 @@ const BRAIN_TYPES = {
         taglineKey: 'type.dynamo.tagline',
         descKey: 'type.dynamo.description',
         traitsKeys: ['type.dynamo.trait1', 'type.dynamo.trait2', 'type.dynamo.trait3', 'type.dynamo.trait4'],
-        // High: action, pressure, extraversion
-        metrics: { creativity: 65, logic: 55, empathy: 48, intuition: 58, drive: 96 },
         color: '#ffd93d'
     }
 };
 
 // Scoring: map dimension scores to brain types
 // Each dimension: A choice = 1, B choice = 0
-function determineBrainType(scores) {
+function rankBrainTypes(scores) {
     // scores is an object: { selfReliance:0|1, novelty:0|1, ... }
     const typeScores = {};
 
@@ -176,17 +170,8 @@ function determineBrainType(scores) {
     if (scores.extraversion === 1) typeScores.dynamo += 2;
     if (scores.selfReliance === 1) typeScores.dynamo += 1;
 
-    // Find top type
-    let maxScore = -1;
-    let resultType = 'creator';
-    Object.entries(typeScores).forEach(([type, score]) => {
-        if (score > maxScore) {
-            maxScore = score;
-            resultType = type;
-        }
-    });
-
-    return resultType;
+    // Highest first. The sort keeps the order above when two types tie.
+    return Object.entries(typeScores).sort((a, b) => b[1] - a[1]);
 }
 
 class BrainTypeQuiz {
@@ -200,8 +185,6 @@ class BrainTypeQuiz {
         this.resultViewTracked = false;
         this.resultInlineAdLoaded = false;
         this.autoStartConsumed = false;
-        this.introStickyViewSent = false;
-        this.introStickyMountTimer = null;
         this.init();
     }
 
@@ -227,7 +210,6 @@ class BrainTypeQuiz {
         this.updateGrowthGuideLink();
         this.syncFooterLinks();
         this.tryAutoStart();
-        if (!this.autoStartConsumed) this.scheduleIntroStickyStart();
     }
 
     trackEvent(eventName, params = {}) {
@@ -269,13 +251,10 @@ class BrainTypeQuiz {
 
     getShareUrl() {
         const url = new URL(window.location.origin + window.location.pathname);
-        const resultType = this.resultType || 'unknown';
         url.searchParams.set('lang', this.getCurrentLang());
         url.searchParams.set('utm_source', 'share');
         url.searchParams.set('utm_medium', 'brain_type_result');
         url.searchParams.set('utm_campaign', 'personality_result_share');
-        url.searchParams.set('utm_content', resultType);
-        if (this.resultType) url.searchParams.set('brain_type', this.resultType);
         return url.toString();
     }
 
@@ -323,60 +302,9 @@ class BrainTypeQuiz {
         setTimeout(() => this.startScan(surface), 80);
     }
 
-    shouldShowIntroStickyStart() {
-        if (this.getAutoStartSurface()) return false;
-        const introScreen = document.getElementById('intro-screen');
-        return Boolean(introScreen && introScreen.classList.contains('active'));
-    }
-
-    updateIntroStickyLabel() {
-        const sticky = document.querySelector('.brain-intro-sticky-start');
-        const label = sticky?.querySelector('.brain-intro-sticky-label');
-        if (label) label.textContent = this.t('button.start');
-    }
-
-    trackIntroStickyView() {
-        if (this.introStickyViewSent) return;
-        this.introStickyViewSent = true;
-        this.trackEvent('brain_type_intro_sticky_view', {
-            event_category: 'brain_type',
-            cta_surface: 'intro_sticky'
-        });
-    }
-
-    removeIntroStickyStart() {
-        if (this.introStickyMountTimer) {
-            clearTimeout(this.introStickyMountTimer);
-            this.introStickyMountTimer = null;
-        }
-        document.querySelector('.brain-intro-sticky-start')?.remove();
-        document.body.classList.remove('has-brain-intro-sticky-start');
-    }
-
-    mountIntroStickyStart() {
-        if (!this.shouldShowIntroStickyStart() || document.querySelector('.brain-intro-sticky-start')) return;
-        const button = document.createElement('button');
-        button.type = 'button';
-        button.className = 'brain-intro-sticky-start';
-        button.setAttribute('data-cta-surface', 'intro_sticky');
-        button.innerHTML = '<span class="brain-intro-sticky-label"></span>';
-        button.addEventListener('click', () => this.startScan('intro_sticky'));
-        document.body.appendChild(button);
-        document.body.classList.add('has-brain-intro-sticky-start');
-        this.updateIntroStickyLabel();
-        this.trackIntroStickyView();
-    }
-
-    scheduleIntroStickyStart() {
-        if (this.introStickyMountTimer) clearTimeout(this.introStickyMountTimer);
-        this.introStickyMountTimer = setTimeout(() => {
-            this.introStickyMountTimer = null;
-            this.mountIntroStickyStart();
-        }, 650);
-    }
-
     setupEventListeners() {
         const startBtn = document.getElementById('start-btn');
+        document.getElementById('start-btn-end')?.addEventListener('click', () => this.startScan('intro_end'));
         if (startBtn) startBtn.addEventListener('click', () => this.startScan(startBtn.getAttribute('data-cta-surface') || 'intro_primary'));
 
         const retryBtn = document.getElementById('retry-btn');
@@ -615,8 +543,6 @@ class BrainTypeQuiz {
         // If on result screen, re-render result
         if (this.resultType) {
             this.displayResult();
-        } else {
-            this.updateIntroStickyLabel();
         }
     }
 
@@ -624,11 +550,6 @@ class BrainTypeQuiz {
         document.querySelectorAll('.screen').forEach(s => s.classList.remove('active'));
         document.getElementById(id).classList.add('active');
         window.scrollTo(0, 0);
-        if (id === 'intro-screen') {
-            this.scheduleIntroStickyStart();
-        } else {
-            this.removeIntroStickyStart();
-        }
     }
 
     // === PHASE 1: RAPID FIRE ===
@@ -673,6 +594,7 @@ class BrainTypeQuiz {
         }
 
         this.isTransitioning = false;
+        this.shownAt = performance.now();
         const scenario = SCENARIOS[this.currentRound];
 
         // Update progress
@@ -730,22 +652,15 @@ class BrainTypeQuiz {
 
             if (this.timeLeft <= 0) {
                 clearInterval(this.timerInterval);
-                this.autoChoice();
             }
         }, 50);
     }
 
-    autoChoice() {
-        // Timeout: random choice with visual indication
-        const random = Math.random() < 0.5 ? 'a' : 'b';
-        const btn = document.getElementById('choice-' + random);
-        btn.classList.add('timeout-auto');
-        this.makeChoice(random, true);
-    }
-
-    makeChoice(choice, isTimeout = false) {
-        if (this.isTransitioning) return;
+    makeChoice(choice) {
+        // The second half of a double tap must not answer the next round.
+        if (this.isTransitioning || performance.now() - this.shownAt < 350) return;
         this.isTransitioning = true;
+        const isTimeout = this.timeLeft <= 0;
 
         clearInterval(this.timerInterval);
 
@@ -759,10 +674,7 @@ class BrainTypeQuiz {
         choiceA.disabled = true;
         choiceB.disabled = true;
 
-        if (!isTimeout) {
-            const selected = document.getElementById('choice-' + choice);
-            selected.classList.add('selected');
-        }
+        document.getElementById('choice-' + choice).classList.add('selected');
 
         // Activate neural pathway in brain SVG
         const np = document.getElementById('np-' + this.currentRound);
@@ -807,7 +719,8 @@ class BrainTypeQuiz {
             if (step >= steps.length) {
                 // Done analyzing
                 setTimeout(() => {
-                    this.resultType = determineBrainType(this.scores);
+                    this.ranking = rankBrainTypes(this.scores);
+                    this.resultType = this.ranking[0][0];
 
                     if (typeof gtag !== 'undefined') {
                         gtag('event', 'test_complete', {
@@ -848,36 +761,20 @@ class BrainTypeQuiz {
         // Description
         document.getElementById('result-description').innerHTML = '<p>' + t(type.descKey) + '</p>';
 
-        // Profile dimensions
+        // The three types with the most points from the ten answers
         const metricsGrid = document.getElementById('metrics-grid');
         metricsGrid.innerHTML = '';
 
-        const metricLabels = {
-            creativity: t('metric.creativity'),
-            logic: t('metric.logic'),
-            empathy: t('metric.empathy'),
-            intuition: t('metric.intuition'),
-            drive: t('metric.drive')
-        };
-
-        const metricColors = {
-            creativity: '#ff6b6b',
-            logic: '#4ecdc4',
-            empathy: '#ff8fab',
-            intuition: '#9b59b6',
-            drive: '#ffd93d'
-        };
-
-        Object.entries(type.metrics).forEach(([key, value]) => {
+        this.ranking.slice(0, 3).forEach(([id, points]) => {
             const row = document.createElement('div');
             row.className = 'metric-row';
             row.innerHTML = `
                 <div class="metric-label">
-                    <span class="metric-name">${metricLabels[key] || key}</span>
-                    <span class="metric-value">${value}%</span>
+                    <span class="metric-name">${BRAIN_TYPES[id].emoji} ${t(BRAIN_TYPES[id].nameKey)}</span>
+                    <span class="metric-value">${t('result.points').replace('{n}', points)}</span>
                 </div>
                 <div class="metric-bar-bg">
-                    <div class="metric-bar-fill" style="background: ${metricColors[key] || '#e040fb'};" data-width="${value}"></div>
+                    <div class="metric-bar-fill" style="background: ${BRAIN_TYPES[id].color};" data-width="${Math.round((points / this.ranking[0][1]) * 100)}"></div>
                 </div>
             `;
             metricsGrid.appendChild(row);
@@ -1035,12 +932,17 @@ class BrainTypeQuiz {
 
         const params = this.getShareEventParams('clipboard');
         this.trackEvent('brain_type_share_click', params);
-        navigator.clipboard.writeText(text).then(() => {
-            alert(t('message.copy_success'));
+        SaveShare.copy(text).then((done) => {
+            if (!done) return;
+            const button = document.getElementById('share-copy');
+            if (button && !button.dataset.copied) {
+                const label = button.innerHTML;
+                button.dataset.copied = '1';
+                button.textContent = t('message.copy_success');
+                setTimeout(() => { button.innerHTML = label; delete button.dataset.copied; }, 1800);
+            }
             this.trackEvent('brain_type_copy_link', params);
             this.trackEvent('share', params);
-        }).catch(() => {
-            alert(t('message.copy_error'));
         });
     }
 

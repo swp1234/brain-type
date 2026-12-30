@@ -5,13 +5,13 @@
     "skipLink": "Aller au contenu"
   },
   "meta": {
-    "description": "Explorez en 10 choix vos préférences créatives, analytiques, empathiques, intuitives, stratégiques et orientées vers l'action.",
+    "description": "Découvrez votre type de cerveau en 10 décisions rapides. Êtes-vous plutôt créatif, analytique ou empathique ? Un quiz en ligne gratuit, ni scanner du cerveau ni diagnostic.",
     "keywords": "test type de cerveau, style cognitif, style de décision, quiz de réflexion",
-    "og_title": "Test de type cérébral - Style cognitif",
-    "og_description": "Explorez vos préférences de décision en 10 questions. Gratuit, privé et sans inscription.",
-    "twitter_title": "Test de type cérébral - Style cognitif",
-    "twitter_description": "Explorez vos préférences de décision en 10 questions.",
-    "page_title": "Test de type cérébral gratuit | DopaBrain"
+    "og_title": "Test de type cérébral - Quiz gratuit, 10 choix rapides",
+    "og_description": "Découvrez votre type de cerveau en 10 décisions rapides. Êtes-vous plutôt créatif, analytique ou empathique ? Un quiz en ligne gratuit, ni scanner du cerveau ni diagnostic.",
+    "twitter_title": "Test de type cérébral - Quiz gratuit, 10 choix rapides",
+    "twitter_description": "Découvrez votre type de cerveau en 10 décisions rapides. Êtes-vous plutôt créatif, analytique ou empathique ? Un quiz en ligne gratuit, ni scanner du cerveau ni diagnostic.",
+    "page_title": "Test de type cérébral - Quiz gratuit, 10 choix rapides | DopaBrain"
   },
   "intro": {
     "title": "Test de type cérébral",
@@ -145,20 +145,14 @@
       "trait4": "Décisions rapides"
     }
   },
-  "metric": {
-    "creativity": "Créativité",
-    "logic": "Logique",
-    "empathy": "Empathie",
-    "intuition": "Intuition",
-    "drive": "Motivation"
-  },
   "result": {
-    "neural_metrics": "Dimensions du profil",
+    "neural_metrics": "Types les plus proches de vos réponses",
     "key_traits": "Traits Clés",
     "share": "Partager le Résultat",
     "related": "Tests Associés",
     "moreTests": "Explorer plus",
-    "profileStat": "Vos réponses se rapprochent de 1 des 8 profils de réflexion."
+    "profileStat": "Vos réponses se rapprochent de 1 des 8 profils de réflexion.",
+    "points": "{n} points"
   },
   "related": {
     "eqTest": "Test QE",
@@ -209,15 +203,15 @@
     "text2": "Les huit profils sont des pistes de réflexion, pas des identités fixes. Comparez le résultat à des situations réelles et gardez seulement ce qui vous aide.",
     "heading3": "Ce que ce quiz ne mesure pas",
     "text3": "Ce quiz de divertissement ne scanne pas le cerveau, ne mesure pas la dopamine, ne pose aucun diagnostic et ne remplace pas un avis psychologique ou médical.",
-    "heading4": "5 Dimensions du Traitement Cognitif",
-    "text4": "Chaque choix intuitif reflète votre équilibre entre cinq modes de pensée : Créativité (idées divergentes), Logique (raisonnement structuré), Empathie (sensibilité relationnelle), Intuition (reconnaissance de motifs) et Énergie d'action (mise en œuvre résolue).",
+    "heading4": "Comment les points sont comptés",
+    "text4": "Chaque réponse ajoute des points aux types qui lui correspondent. Après dix choix, le type qui a le plus de points est votre résultat, et les deux suivants sont affichés avec lui.",
     "heading5": "Foire Aux Questions (FAQ)",
     "faq1Q": "Q: Les styles cognitifs peuvent-ils évoluer avec le temps ?",
     "faq1A": "A: Oui. Contrairement à des structures figées, vos habitudes de décision s'adaptent naturellement à votre environnement, votre métier, votre niveau de stress et votre entraînement mental.",
     "faq2Q": "Q: Existe-t-il un type de cerveau supérieur aux autres ?",
     "faq2A": "A: Absolument pas. La réussite collective repose sur la complémentarité des profils : analystes rigoureux, pionniers visionnaires, communicateurs empathiques et exécutants méthodiques.",
     "faq3Q": "Q: Pourquoi limiter chaque question à 3 secondes ?",
-    "faq3A": "A: Cette contrainte de temps évite la rationalisation excessive et sollicite le « Système 1 » de Daniel Kahneman, axé sur les raccourcis heuristiques intuitifs.",
+    "faq3A": "A : Pour que vous choisissiez selon votre première réaction plutôt que de peser chaque option. Quand le temps est écoulé, rien n’est choisi à votre place : vous pouvez prendre votre temps.",
     "faq4Q": "Q: Mes choix restent-ils confidentiels ?",
     "faq4A": "A: Totalement confidentiels. Tous les calculs s'exécutent en local dans votre navigateur. Aucune donnée n'est collectée ni transmise à un serveur.",
     "heading6": "Références & Fondements Théoriques",

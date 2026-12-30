@@ -5,13 +5,13 @@
     "skipLink": "Pular para o conteúdo"
   },
   "meta": {
-    "description": "Explore em 10 escolhas suas preferências criativas, analíticas, empáticas, intuitivas, estratégicas e orientadas à ação.",
+    "description": "Descubra seu tipo de cérebro com 10 decisões rápidas. Você é mais criador, analista ou empático? É um quiz online grátis, não um exame do cérebro nem um diagnóstico.",
     "keywords": "teste tipo cerebral, estilo cognitivo, estilo de decisão, quiz de pensamento",
-    "og_title": "Teste de tipo cerebral - Estilo cognitivo",
-    "og_description": "Explore suas preferências de decisão em 10 perguntas. Grátis, privado e sem cadastro.",
-    "twitter_title": "Teste de tipo cerebral - Estilo cognitivo",
-    "twitter_description": "Explore suas preferências de decisão em 10 perguntas.",
-    "page_title": "Teste de tipo cerebral grátis | DopaBrain"
+    "og_title": "Teste de tipo cerebral - Quiz grátis, 10 escolhas",
+    "og_description": "Descubra seu tipo de cérebro com 10 decisões rápidas. Você é mais criador, analista ou empático? É um quiz online grátis, não um exame do cérebro nem um diagnóstico.",
+    "twitter_title": "Teste de tipo cerebral - Quiz grátis, 10 escolhas",
+    "twitter_description": "Descubra seu tipo de cérebro com 10 decisões rápidas. Você é mais criador, analista ou empático? É um quiz online grátis, não um exame do cérebro nem um diagnóstico.",
+    "page_title": "Teste de tipo cerebral - Quiz grátis, 10 escolhas | DopaBrain"
   },
   "intro": {
     "title": "Teste de tipo cerebral",
@@ -145,20 +145,14 @@
       "trait4": "Decisões rápidas"
     }
   },
-  "metric": {
-    "creativity": "Criatividade",
-    "logic": "Lógica",
-    "empathy": "Empatia",
-    "intuition": "Intuição",
-    "drive": "Impulso"
-  },
   "result": {
-    "neural_metrics": "Dimensões do perfil",
+    "neural_metrics": "Tipos mais próximos das suas respostas",
     "key_traits": "Traços Principais",
     "share": "Compartilhar Resultado",
     "related": "Testes Relacionados",
     "moreTests": "Explorar mais",
-    "profileStat": "Suas respostas se aproximam de 1 dos 8 perfis de reflexão."
+    "profileStat": "Suas respostas se aproximam de 1 dos 8 perfis de reflexão.",
+    "points": "{n} pontos"
   },
   "related": {
     "eqTest": "Teste de QE",
@@ -209,15 +203,15 @@
     "text2": "Os oito perfis são pontos de reflexão, não identidades fixas. Compare o resultado com situações reais e use apenas o que for útil.",
     "heading3": "O que este quiz não mede",
     "text3": "Este quiz de entretenimento não escaneia o cérebro, não mede dopamina, não diagnostica condições e não substitui orientação psicológica ou médica.",
-    "heading4": "5 Dimensões do Processamento Cognitivo",
-    "text4": "Suas escolhas refletem o equilíbrio entre cinco estilos mentais: Criatividade (pensamento divergente), Lógica (raciocínio estruturado), Empatia (sensibilidade interpessoal), Intuição (reconhecimento ágil de padrões) e Ação (execução focada).",
+    "heading4": "Como os pontos são contados",
+    "text4": "Cada resposta soma pontos aos tipos com que combina. Depois de dez escolhas, o tipo com mais pontos é o seu resultado, e os dois seguintes aparecem junto.",
     "heading5": "Perguntas Frequentes (FAQ)",
     "faq1Q": "Q: Os estilos cognitivos podem mudar com o tempo?",
     "faq1A": "A: Sim. Hábitos de pensamento e decisão adaptam-se dinamicamente conforme seu ambiente profissional, fases de vida, níveis de estresse e treino reflexivo.",
     "faq2Q": "Q: Algum tipo de cérebro é superior aos demais?",
     "faq2A": "A: De forma alguma. Soluções inovadoras exigem perfis complementares: analistas minuciosos, visionários criativos, comunicadores empáticos e executores práticos.",
     "faq3Q": "Q: Por que o teste utiliza escolhas rápidas de 3 segundos?",
-    "faq3A": "A: O limite ágil reduz o cálculo consciente e a autocrítica, acessando o 'Sistema 1' de heurística intuitiva conceituado por Daniel Kahneman.",
+    "faq3A": "A: Para você escolher pela primeira reação em vez de pesar cada opção. Quando o tempo acaba, nada é escolhido por você, então pode ir com calma.",
     "faq4Q": "Q: Minhas respostas e resultados são privados?",
     "faq4A": "A: 100% privados. Todo o processamento ocorre no próprio navegador, sem envio ou armazenamento de informações em servidores externos.",
     "heading6": "Referências e Fundamentos Científicos",

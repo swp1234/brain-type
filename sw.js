@@ -1,5 +1,5 @@
 // 뇌 유형 테스트 - Service Worker
-const CACHE_NAME = 'brain-type-v14-loader';
+const CACHE_NAME = 'brain-type-v15-own-answers';
 const urlsToCache = [
     './',
     './index.html',
@@ -49,7 +49,7 @@ self.addEventListener('fetch', (event) => {
                     }).catch(() => {});
                     return response;
                 }
-                return fetch(event.request);
+                return fetch(event.request).catch(async () => (await caches.match(event.request, { ignoreSearch: true })) || Response.error());
             })
     );
 });

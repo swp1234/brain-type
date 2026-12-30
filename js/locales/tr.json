@@ -5,13 +5,13 @@
     "skipLink": "Ana içeriğe geç"
   },
   "meta": {
-    "description": "10 seçimle yaratıcı, analitik, empatik, sezgisel, stratejik ve eylem odaklı karar tercihlerinizi keşfedin.",
+    "description": "10 hızlı kararla beyin tipinizi keşfedin. Yaratıcı mı, analizci mi, empatik mi? Ücretsiz bir online testtir; beyin taraması veya teşhis değildir.",
     "keywords": "beyin tipi testi, bilişsel stil, karar stili, düşünme tarzı testi",
-    "og_title": "Beyin Tipi Testi - Bilişsel Stil",
-    "og_description": "10 soruyla karar tercihlerinizi keşfedin. Ücretsiz, gizli ve kayıt gerektirmez.",
-    "twitter_title": "Beyin Tipi Testi - Bilişsel Stil",
-    "twitter_description": "10 soruyla karar tercihlerinizi keşfedin.",
-    "page_title": "Ücretsiz Beyin Tipi Testi | DopaBrain"
+    "og_title": "Beyin Tipi Testi - Ücretsiz Online Test, 10 Seçim",
+    "og_description": "10 hızlı kararla beyin tipinizi keşfedin. Yaratıcı mı, analizci mi, empatik mi? Ücretsiz bir online testtir; beyin taraması veya teşhis değildir.",
+    "twitter_title": "Beyin Tipi Testi - Ücretsiz Online Test, 10 Seçim",
+    "twitter_description": "10 hızlı kararla beyin tipinizi keşfedin. Yaratıcı mı, analizci mi, empatik mi? Ücretsiz bir online testtir; beyin taraması veya teşhis değildir.",
+    "page_title": "Beyin Tipi Testi - Ücretsiz Online Test, 10 Seçim | DopaBrain"
   },
   "intro": {
     "title": "Beyin Tipi Testi",
@@ -145,20 +145,14 @@
       "trait4": "Hızlı kararlar"
     }
   },
-  "metric": {
-    "creativity": "Yaratıcılık",
-    "logic": "Mantık",
-    "empathy": "Empati",
-    "intuition": "Sezgi",
-    "drive": "Motivasyon"
-  },
   "result": {
-    "neural_metrics": "Profil Boyutları",
+    "neural_metrics": "Yanıtlarınıza en yakın tipler",
     "key_traits": "Temel Özellikler",
     "share": "Sonucu Paylaş",
     "related": "İlgili Testler",
     "moreTests": "Daha fazla keşfet",
-    "profileStat": "Yanıtların 8 düşünme profilinden 1’ine en yakın örüntüyü gösteriyor."
+    "profileStat": "Yanıtların 8 düşünme profilinden 1’ine en yakın örüntüyü gösteriyor.",
+    "points": "{n} puan"
   },
   "related": {
     "eqTest": "EQ Testi",
@@ -209,15 +203,15 @@
     "text2": "Sekiz profil sabit kimlikler değil, düşünme ipuçlarıdır. Sonucu gerçek durumlarla karşılaştırın ve yalnızca yararlı gözlemleri kullanın.",
     "heading3": "Bu Test Neyi Ölçmez",
     "text3": "Bu eğlence testi beyni taramaz, dopamin ölçmez, tanı koymaz ve psikolojik ya da tıbbi tavsiyenin yerine geçmez.",
-    "heading4": "5 Temel Bilişsel İşlem Boyutu",
-    "text4": "Seçimleriniz beş düşünme biçimini yansıtır: Yaratıcılık (özgün fikirler), Mantık (yapılandırılmış analiz), Empati (duygusal farkındalık), Sezgi (örüntü tanıma) ve İtki (kararlı uygulama).",
+    "heading4": "Puanlar nasıl hesaplanıyor",
+    "text4": "Her yanıt, uyduğu tiplere puan ekler. On seçimden sonra en çok puanı alan tip sonucunuz olur; sonraki iki tip de birlikte gösterilir.",
     "heading5": "Sıkça Sorulan Sorular (SSS)",
     "faq1Q": "Q: Bilişsel tarzlar zamanla değişebilir mi?",
     "faq1A": "A: Evet. Düşünme alışkanlıkları ve karar verme biçimleri çevreye, kariyere, stres düzeyine ve zihinsel pratiğe göre esnek biçimde uyum sağlar.",
     "faq2Q": "Q: Bir beyin tipi diğerlerinden üstün müdür?",
     "faq2A": "A: Kesinlikle hayır. Başarılı kararlar; analitik sorgulayıcılar, vizyoner öncüler, empatik dinleyiciler ve disiplinli uygulayıcıların dengesine dayanır.",
     "faq3Q": "Q: Test neden 3 saniyelik hızlı seçimler kullanıyor?",
-    "faq3A": "A: Hızlı süre sınırı, aşırı analizi önleyerek Daniel Kahneman'ın tanımladığı 'Sistem 1' sezgisel sezgi mekanizmasını doğrudan harekete geçirir.",
+    "faq3A": "A: Her seçeneği tartmak yerine ilk tepkinizle seçmeniz için. Süre dolduğunda sizin yerinize seçim yapılmaz, bu yüzden acele etmenize gerek yok.",
     "faq4Q": "Q: Cevaplarım gizli tutuluyor mu?",
     "faq4A": "A: Tamamen gizlidir. Tüm hesaplamalar doğrudan tarayıcınızda yerel olarak gerçekleşir; hiçbir veri sunucuya iletilmez.",
     "heading6": "Bilimsel Referanslar",
